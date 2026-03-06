@@ -164,7 +164,7 @@
   /* =====================================================
      6. FOOTER YEAR
      ===================================================== */
-  var yearEl = document.getElementById('footer-year');
+  const yearEl = document.getElementById('footer-year');
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
   }

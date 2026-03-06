@@ -744,7 +744,6 @@ ol[role="list"] {
 .cta__subtitle {
   font-size: var(--text-lg);
   color: rgba(255,255,255,0.85);
-  margin-bottom: var(--space-10);
   max-width: 480px;
   margin-inline: auto;
   margin-bottom: var(--space-10);
